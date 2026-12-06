@@ -1,5 +1,7 @@
 # Curveball Error Budget
 
+[Exact block schedules on six graphs](paper/schedules/candidate-curveball-schedules.pdf) · [Enumeration and proof](paper/schedules/). At one-percent total variation the three update rules require 53, 19 and 17 attempts.
+
 We make a recent OpenAI all-degree-sequence theorem usable as an explicit
 sampling-error budget for ordinary Curveball. Give the planner a graph's degrees
 and an error tolerance; it returns a conservative sufficient number of attempted
