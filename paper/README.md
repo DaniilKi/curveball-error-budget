@@ -33,3 +33,8 @@ in an independently checked archival record, not in preserved historical assets.
 Use [CITATION.cff](../CITATION.cff) for the software version actually used, and
 credit [NOTICE](../NOTICE)'s mathematical/algorithmic sources. Study-derived
 notes have separate licensing; their original bytes and failed gates are retained.
+
+## Curveball schedules and exact time changes
+
+[Schedules note](schedules/candidate-curveball-schedules.pdf): the 53, 19 and 17 attempt comparison on six graphs.
+[Companion note](schedules/exact-time-changes.pdf): exact Binomial time change for forced vertices, exact gap of two-hub block compositions and an eleven-label example (gap 1/22, 92 attempts). It is a hand-proved note with exact finite computations ([rebuild script](schedules/rebuild_curveball.py)); review is internal (AI research agents) and no outside specialist has reviewed it. It does not change the package, its planner or any version.

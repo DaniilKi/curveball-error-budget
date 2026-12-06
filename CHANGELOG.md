@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased - paper notes only (6 December 2026)
+
+- Add the companion note `paper/schedules/exact-time-changes.pdf` (source `exact-time-changes.md`): the exact Binomial time change after removing forced vertices, the exact spectrum and gap of two-hub block compositions (smallest block size over n(n-1)), and an eleven-label example (gap 1/22, 92 attempts), with a statement of what the Curveball mixing literature proves.
+- Add the independent exact rebuild script `paper/schedules/rebuild_curveball.py` (prints PASS). Add one cross-reference sentence to the schedules note; its 53, 19 and 17 counts are unchanged.
+- No package code, release file, planner output or version number is changed. Internal AI-agent review only; no outside specialist review.
+
 ## 0.4.0 - NetworKit graph-to-planner adapter
 
 - Add `curveball_trade_plan_from_networkit` and frozen `NetworkitGraphTradePlan` with ordered active IDs, optional exact labels and isolated-node preservation.
