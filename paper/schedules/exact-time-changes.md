@@ -145,7 +145,7 @@ The degrees $(6,6,1,1,3,3,3,3)$ of the [schedules note](candidate-curveball-sche
 
 # 4b. Lean 4 formalisation (new in this version)
 
-Files are in the `lean/` folder of the accompanying material (nine files, listed with their replay commands in `SHIP.md`); every file compiles with Lean 4.35.0-rc3 and Mathlib revision `c55e6e786f49471c72fbddbec5415808896aec1e` (`inputRev` in the lake manifest of the project used), `sorry`-free, and `#print axioms` of every declaration below lists exactly `propext`, `Classical.choice`, `Quot.sound`. Each declaration states which numbered statement it is and what is modelled.
+Files are in the `lean/` folder of the accompanying material (nine files, each with its compiler output `.out` beside it; to replay, compile each file with `lake env lean` in a Lean project with Mathlib at the revision below); every file compiles with Lean 4.35.0-rc3 and Mathlib revision `c55e6e786f49471c72fbddbec5415808896aec1e` (`inputRev` in the lake manifest of the project used), `sorry`-free, and `#print axioms` of every declaration below lists exactly `propext`, `Classical.choice`, `Quot.sound`. Each declaration states which numbered statement it is and what is modelled.
 
 | Lean declaration (file) | Paper statement | What is modelled |
 |---|---|---|
