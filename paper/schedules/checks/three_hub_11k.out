@@ -1,0 +1,26 @@
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=1 t=3 n=6 N=6 time=0.0s rational=True a_min=3 pred=3 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('3', 4), ('6', 1)]
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=2 t=4 n=7 N=12 time=0.0s rational=True a_min=10/3 pred=10/3 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('10/3', 3), ('11/3', 3), ('5', 2), ('7', 3)]
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=3 t=5 n=8 N=20 time=0.0s rational=True a_min=15/4 pred=15/4 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('15/4', 4), ('17/4', 4), ('6', 5), ('8', 6)]
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=4 t=6 n=9 N=30 time=0.0s rational=True a_min=21/5 pred=21/5 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('21/5', 5), ('24/5', 5), ('7', 9), ('9', 10)]
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=5 t=7 n=10 N=42 time=0.0s rational=True a_min=14/3 pred=14/3 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('14/3', 6), ('16/3', 6), ('8', 14), ('10', 15)]
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=6 t=8 n=11 N=56 time=0.0s rational=True a_min=36/7 pred=36/7 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('36/7', 7), ('41/7', 7), ('9', 20), ('11', 21)]
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=7 t=9 n=12 N=72 time=0.0s rational=True a_min=45/8 pred=45/8 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('45/8', 8), ('51/8', 8), ('10', 27), ('12', 28)]
+   hand-derived operator equals C(n,2)(I-P) entrywise: True
+k=8 t=10 n=13 N=90 time=0.1s rational=True a_min=55/9 pred=55/9 match=True spectrum_formula=True
+   eigenvalues of C(n,2)(I-P) with multiplicity: [('0', 1), ('55/9', 9), ('62/9', 9), ('11', 35), ('13', 36)]
+RESULT: a_min = C(t+1,2)/(t-1) and the full spectrum {0, t(t+1)/(2(t-1)) x(t-1), (t^2+3t-6)/(2(t-1)) x(t-1), (t+1) x t(t-3)/2, (t+3) x (t-1)(t-2)/2} for p=(1,1,k), k=1..8: True
+PASS

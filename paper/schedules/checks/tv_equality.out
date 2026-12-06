@@ -1,0 +1,9 @@
+checked 8496 (sequence, start, t) triples; TV <= mixture always; equality in 2912, strict inequality in 5584
+cores with exactly one nontrivial eigenvalue (exact TV formula (1-1/N) lam^t verified): 48
+  strict example: d=(2, 2, 2, 1, 1, 0), core states 7, t=3, start 1: TV=456269/1275750 < mixture=131201/364500  (diff 2.300e-03)
+  strict example: d=(2, 2, 2, 1, 1, 0), core states 7, t=3, start 2: TV=456269/1275750 < mixture=131201/364500  (diff 2.300e-03)
+  strict example: d=(2, 2, 2, 1, 1, 0), core states 7, t=3, start 3: TV=456269/1275750 < mixture=131201/364500  (diff 2.300e-03)
+  strict example: d=(2, 2, 2, 1, 1, 0), core states 7, t=3, start 4: TV=456269/1275750 < mixture=131201/364500  (diff 2.300e-03)
+  strict example: d=(2, 2, 2, 1, 1, 0), core states 7, t=3, start 5: TV=456269/1275750 < mixture=131201/364500  (diff 2.300e-03)
+  strict example: d=(2, 2, 2, 1, 1, 0), core states 7, t=3, start 6: TV=456269/1275750 < mixture=131201/364500  (diff 2.300e-03)
+PASS

@@ -1,0 +1,7 @@
+n=3: 63 degree vectors
+n=4: 2656 degree vectors
+n=5: 225025 degree vectors
+forced (out and in extreme) cases checked: 15896; failures: 0
+control (exactly one of out-/in-degree extreme; the identity need not hold): 209992 (d,v) cases, v is exchanged in some pair update in 104996
+RESULT: directed forced-vertex time change alpha=(n-2)/n verified on 15896 cases, n<= 5
+PASS

@@ -1,0 +1,34 @@
+leanrun: slot slot1, free 6 GB, compiling paper/schedules/lean/Numerics6.lean
+paper/schedules/lean/Numerics6.lean:55:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.tvRow_mul_le`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/Numerics6.lean:114:40: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/Numerics6.lean:120:61: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'CurveballLean.core_first_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.six_labels_first_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.P6_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.LL_RR_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.ordinary_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.fixed_p_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.sched_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.sched_17_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.sched_17_ten_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.Pord_annihilated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.Pord_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.Pord_eigvec' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

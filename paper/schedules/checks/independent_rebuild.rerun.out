@@ -1,0 +1,14 @@
+Independent exact rebuild (hardening pass): bitmask graphs, redistribution kernel, python-flint
+redistribution kernel == fibre kernel and Lemma 0, all graphical sequences n<=6: 148 sequences, 1040 states
+time change on all graphical sequences with a forced vertex, 3<=n<=7 (states<=120 for matrices): 300 sequences verified for P=(1-a)I+aP_core, 176 with >1 state (spectrum map, gap scaling, binomial mixture t=1..4); 44 too large/unfactored
+Lemma 3: 321 graphical sequences (n<=7) admit a split; 2387 splits (K,I,B), all with forced structure and product bijection; kernel factorisation entrywise verified on 2383 splits (|Omega|<=60); includes |U|=1 (forced vertex, Theorem 1)
+Theorem 5: spectrum with multiplicities and gap verified on 60 ordered compositions of up to 3 blocks, n<=12
+eleven labels (independent integer arithmetic): first time within 1/100 = 92; TV(91)=0.010286970423, TV(92)=0.009796115403
+Short's bound gap >= 2/C(n,2): scanned 1340 graphical sequences with >1 state, 4<=n<=8 (skipped 111 with >1200 states): no violation
+  min gap/(2/C(n,2)) per n: {4: np.float64(1.0), 5: np.float64(1.0), 6: np.float64(1.0), 7: np.float64(1.0), 8: np.float64(1.0)}
+  equality (gap = 2/C(n,2)) for 83 sequences; with M>2 realizations:
+    n=8 d=(6, 6, 3, 3, 3, 3, 1, 1) M=6
+    n=8 d=(6, 6, 4, 4, 3, 3, 1, 1) M=4
+    n=8 d=(6, 6, 4, 4, 4, 4, 1, 1) M=6
+PASS
+exit=0

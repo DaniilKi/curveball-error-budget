@@ -2,6 +2,8 @@
 
 ## Unreleased - paper notes only (6 December 2026)
 
+- Hardened revision of the companion note (second internal referee round): adds a total-variation criterion, the three-hub and directed forced-vertex statements, nine Lean 4 files under `paper/schedules/lean/` with compiler output, and the check scripts under `paper/schedules/checks/`. Paper notes and checks only.
+
 - Add the companion note `paper/schedules/exact-time-changes.pdf` (source `exact-time-changes.md`): the exact Binomial time change after removing forced vertices, the exact spectrum and gap of two-hub block compositions (smallest block size over n(n-1)), and an eleven-label example (gap 1/22, 92 attempts), with a statement of what the Curveball mixing literature proves.
 - Add the independent exact rebuild script `paper/schedules/rebuild_curveball.py` (prints PASS). Add one cross-reference sentence to the schedules note; its 53, 19 and 17 counts are unchanged.
 - No package code, release file, planner output or version number is changed. Internal AI-agent review only; no outside specialist review.

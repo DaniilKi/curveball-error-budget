@@ -1,0 +1,25 @@
+leanrun: slot slot1, free 12 GB, compiling paper/schedules/lean/Numerics18b.lean
+paper/schedules/lean/Numerics18b.lean:56:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.tvRow_mul_le`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/Numerics18b.lean:257:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'CurveballLean.pow_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.eigenvalue_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.P18_ds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.P18_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.E_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.E_traces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.P18_eigenvalue_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.P18_eigvec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.eleven_first_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.E_P18' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

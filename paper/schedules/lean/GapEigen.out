@@ -1,0 +1,32 @@
+leanrun: slot slot1, free 12 GB, compiling paper/schedules/lean/GapEigen.lean
+paper/schedules/lean/GapEigen.lean:4:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+paper/schedules/lean/GapEigen.lean:46:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.bil_symm`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/GapEigen.lean:49:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.sum_eq_dot_one`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/GapEigen.lean:52:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.dot_self_eq_zero'`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/GapEigen.lean:67:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.dot_add`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'CurveballLean.form_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.gap_is_second_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

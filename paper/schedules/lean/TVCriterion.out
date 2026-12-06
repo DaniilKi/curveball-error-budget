@@ -1,0 +1,42 @@
+leanrun: slot slot1, free 14 GB, compiling paper/schedules/lean/TVCriterion.lean
+paper/schedules/lean/TVCriterion.lean:6:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+paper/schedules/lean/TVCriterion.lean:240:12: warning: This simp argument is unused:
+  Finset.sum_ite_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/TVCriterion.lean:276:15: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+paper/schedules/lean/TVCriterion.lean:271:17: warning: This simp argument is unused:
+  abs_of_nonneg (by positivity : (0 : ℝ) ≤ 1 / (Fintype.card S : ℝ))
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/TVCriterion.lean:286:40: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+paper/schedules/lean/TVCriterion.lean:286:53: warning: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CurveballLean.abs_wsum_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.tv_mixture_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.tv_mixture_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.tv_const_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.tv_single_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.tv_eigen_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

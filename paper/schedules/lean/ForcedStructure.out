@@ -1,0 +1,3 @@
+leanrun: slot slot1, free 6 GB, compiling paper/schedules/lean/ForcedStructure.lean
+'CurveballLean.forced_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

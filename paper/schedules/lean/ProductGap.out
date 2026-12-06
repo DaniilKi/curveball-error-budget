@@ -1,0 +1,116 @@
+leanrun: slot slot1, free 6 GB, compiling paper/schedules/lean/ProductGap.lean
+paper/schedules/lean/ProductGap.lean:8:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+paper/schedules/lean/ProductGap.lean:61:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.prodK_eq_kron`:
+  [Fintype ι]
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:69:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.sub_prodK_apply`:
+  [Fintype ι]
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:75:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+paper/schedules/lean/ProductGap.lean:105:15: warning: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/ProductGap.lean:110:15: warning: This simp argument is unused:
+  dotProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/ProductGap.lean:119:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.bil_symm`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:122:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.sub_symm`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:147:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.jensen`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:180:21: warning: Variable name `hU1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+paper/schedules/lean/ProductGap.lean:246:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.dot_prod_left`:
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:250:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.dot_prod_right`:
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:278:82: warning: This simp argument is unused:
+  Finset.sum_const_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_const, Finset.card_univ, nsmul_eq_mul, hv0, mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/ProductGap.lean:366:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.sub_lazyK`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/ProductGap.lean:369:34: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/ProductGap.lean:369:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'CurveballLean.prodK_eq_kron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.energy_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.poinc_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.isGap_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.prod_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.good_prodK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.good_lazyK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.isGap_lazyK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.ng_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.ng_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.ng_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.cor6_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.minG_eq_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.ng_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.ng_forced_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.minG_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.minG_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.le_minG' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

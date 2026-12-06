@@ -1,0 +1,15 @@
+leanrun: slot slot1, free 20 GB, compiling paper/schedules/lean/BlockArithmetic.lean
+paper/schedules/lean/BlockArithmetic.lean:63:29: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CurveballLean.choose_two_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.identity_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.block_eigen_alg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.a_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.gap_single_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.gap_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.weights_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

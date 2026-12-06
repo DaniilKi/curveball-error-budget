@@ -1,0 +1,118 @@
+leanrun: slot slot1, free 6 GB, compiling paper/schedules/lean/CurveballTheorem1.lean
+paper/schedules/lean/CurveballTheorem1.lean:86:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+paper/schedules/lean/CurveballTheorem1.lean:92:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+paper/schedules/lean/CurveballTheorem1.lean:122:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.SameFibre.refl`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/CurveballTheorem1.lean:125:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.SameFibre.swap`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/CurveballTheorem1.lean:326:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.forced_swap`:
+  [Fintype W]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/CurveballTheorem1.lean:338:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.res_ext`:
+  [Fintype W]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/CurveballTheorem1.lean:339:30: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+paper/schedules/lean/CurveballTheorem1.lean:339:46: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+paper/schedules/lean/CurveballTheorem1.lean:341:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.forced_ext`:
+  [Fintype W]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype W] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/CurveballTheorem1.lean:353:0: warning: automatically included section variable(s) unused in theorem `CurveballLean.deg_none`:
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+paper/schedules/lean/CurveballTheorem1.lean:358:8: warning: This simp argument is unused:
+  this
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+paper/schedules/lean/CurveballTheorem1.lean:378:37: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+paper/schedules/lean/CurveballTheorem1.lean:378:46: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+paper/schedules/lean/CurveballTheorem1.lean:378:37: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+paper/schedules/lean/CurveballTheorem1.lean:378:46: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+paper/schedules/lean/CurveballTheorem1.lean:389:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+paper/schedules/lean/CurveballTheorem1.lean:393:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+paper/schedules/lean/CurveballTheorem1.lean:407:39: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+paper/schedules/lean/CurveballTheorem1.lean:407:48: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+paper/schedules/lean/CurveballTheorem1.lean:407:39: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+paper/schedules/lean/CurveballTheorem1.lean:407:48: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+'CurveballLean.forced_vertex_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.forced_vertex_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.forced_vertex_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.forced_vertex_dominating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.Qk_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.Q_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.Q_nested'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveballLean.Q_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

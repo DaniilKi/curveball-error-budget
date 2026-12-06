@@ -1,0 +1,3 @@
+checked 8784 (sequence, t, start) triples: equality 3200, strict 5584; criterion failures 0
+smallest strict example (by n, core size, t): d=(3, 2, 2, 2, 1, 0) n=6 core states=6 t=5 start=0: TV=651028201/2952450000 < mixture=326341153/1476225000
+PASS
