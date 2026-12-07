@@ -1,5 +1,7 @@
 # Curveball Error Budget
 
+Archived on Zenodo: exact time changes for Curveball shuffles, [doi:10.5281/zenodo.24897330](https://doi.org/10.5281/zenodo.24897330).
+
 [Exact block schedules on six graphs](paper/schedules/candidate-curveball-schedules.pdf) · [Enumeration and proof](paper/schedules/). At one-percent total variation the three update rules require 53, 19 and 17 attempts.
 
 We make a recent OpenAI all-degree-sequence theorem usable as an explicit
